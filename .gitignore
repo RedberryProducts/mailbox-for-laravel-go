@@ -1,0 +1,5 @@
+.env
+*.sqlite*
+*.eml
+.DS_Store
+/target/
